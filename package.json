@@ -45,16 +45,20 @@
     "surrogate-pairs",
     "stream"
   ],
-  "author": "",
+  "author": {
+    "name": "Jeong Min Cho",
+    "email": "jeongmincho4@gmail.com",
+    "url": "https://www.npmjs.com/~jeongmincho"
+  },
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com/Jeong-Min-Cho/unicode-escaper.git"
   },
   "bugs": {
-    "url": ""
+    "url": "https://github.com/Jeong-Min-Cho/unicode-escaper/issues"
   },
-  "homepage": "",
+  "homepage": "https://github.com/Jeong-Min-Cho/unicode-escaper#readme",
   "engines": {
     "node": ">=18.0.0"
   },

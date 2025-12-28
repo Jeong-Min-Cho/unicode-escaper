@@ -1,0 +1,27 @@
+# Source files
+src/
+
+# Config files
+tsconfig.json
+tsup.config.ts
+vitest.config.ts
+.eslintrc*
+.prettierrc*
+
+# Test files
+*.test.ts
+*.spec.ts
+__tests__/
+coverage/
+
+# Development files
+.git/
+.github/
+.vscode/
+.idea/
+
+# Misc
+*.log
+*.tgz
+.DS_Store
+Thumbs.db
